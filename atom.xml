@@ -6,7 +6,7 @@
   <link href="https://muneakira6.github.io/atom.xml" rel="self"/>
   
   <link href="https://muneakira6.github.io/"/>
-  <updated>2026-12-01T12:00:00.000Z</updated>
+  <updated>2026-12-18T11:36:02.299Z</updated>
   <id>https://muneakira6.github.io/</id>
   
   <author>
@@ -15,6 +15,25 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>秩父 当天往返 —— 2026-12-19（土）</title>
+    <link href="https://muneakira6.github.io/%E7%A7%A9%E7%88%B6_2026-12-19.html"/>
+    <id>https://muneakira6.github.io/%E7%A7%A9%E7%88%B6_2026-12-19.html</id>
+    <published>2026-12-18T11:40:00.000Z</published>
+    <updated>2026-12-18T11:36:02.299Z</updated>
+    
+    
+    <summary type="html">秩父 当天往返 —— 2026-12-19（土）：盆地东西两侧的眺望＋秩父事件的音楽寺＋荒川西岸的札所</summary>
+    
+    
+    
+    <category term="Others" scheme="https://muneakira6.github.io/categories/Others/"/>
+    
+    
+    <category term="外人" scheme="https://muneakira6.github.io/tags/%E5%A4%96%E4%BA%BA/"/>
+    
+  </entry>
   
   <entry>
     <title>台北 2泊3日｜11/28（六）〜11/30（一）LISANI！TAIPEI 2026</title>
@@ -417,25 +436,6 @@
     
     
     <category term="Other" scheme="https://muneakira6.github.io/categories/Other/"/>
-    
-    
-    <category term="Pseudo-tech" scheme="https://muneakira6.github.io/tags/Pseudo-tech/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Dumping My own L3 CDM with Android Studio</title>
-    <link href="https://muneakira6.github.io/DRM.html"/>
-    <id>https://muneakira6.github.io/DRM.html</id>
-    <published>2025-04-01T15:23:56.000Z</published>
-    <updated>2025-08-26T06:03:08.000Z</updated>
-    
-    
-    <summary type="html">A hands-on walkthrough of dumping my own Widevine L3 CDM with Android Studio and Frida: emulator setup, pushing the Frida server, identifying the target functions, and running the dumper.</summary>
-    
-    
-    
-    <category term="Tech" scheme="https://muneakira6.github.io/categories/Tech/"/>
     
     
     <category term="Pseudo-tech" scheme="https://muneakira6.github.io/tags/Pseudo-tech/"/>
