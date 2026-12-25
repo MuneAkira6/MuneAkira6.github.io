@@ -6,7 +6,7 @@
   <link href="https://muneakira6.github.io/atom.xml" rel="self"/>
   
   <link href="https://muneakira6.github.io/"/>
-  <updated>2026-12-18T12:52:56.204Z</updated>
+  <updated>2026-12-25T12:18:10.115Z</updated>
   <id>https://muneakira6.github.io/</id>
   
   <author>
@@ -15,6 +15,25 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>伊豆 1泊2日 —— 2026-12-26（土）〜12-27（日）</title>
+    <link href="https://muneakira6.github.io/%E4%BC%8A%E8%B1%86_2026-12-26.html"/>
+    <id>https://muneakira6.github.io/%E4%BC%8A%E8%B1%86_2026-12-26.html</id>
+    <published>2026-12-25T12:18:00.000Z</published>
+    <updated>2026-12-25T12:18:10.115Z</updated>
+    
+    
+    <summary type="html">伊豆 1泊2日 —— 2026-12-26（土）〜12-27（日）：堂ヶ島的落海、須崎遊歩道、爪木崎的灯台和水仙、城ヶ崎</summary>
+    
+    
+    
+    <category term="Others" scheme="https://muneakira6.github.io/categories/Others/"/>
+    
+    
+    <category term="外人" scheme="https://muneakira6.github.io/tags/%E5%A4%96%E4%BA%BA/"/>
+    
+  </entry>
   
   <entry>
     <title>东急沿线散步：九品仏 → 等々力渓谷 → 多摩川 —— 2026-12-19（土）</title>
@@ -406,25 +425,6 @@
     <category term="Sideloady" scheme="https://muneakira6.github.io/tags/Sideloady/"/>
     
     <category term="ゲーム" scheme="https://muneakira6.github.io/tags/%E3%82%B2%E3%83%BC%E3%83%A0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>console.log の代わりに Logpoints を使う話</title>
-    <link href="https://muneakira6.github.io/logpoint.html"/>
-    <id>https://muneakira6.github.io/logpoint.html</id>
-    <published>2025-05-02T15:23:56.000Z</published>
-    <updated>2025-08-26T06:04:05.000Z</updated>
-    
-    
-    <summary type="html">console.log の代わりに Chrome / Edge の Logpoints を使う話。コードを一切編集せずにログを出せる仕組みと、その具体的な使い方を紹介する。</summary>
-    
-    
-    
-    <category term="Tech" scheme="https://muneakira6.github.io/categories/Tech/"/>
-    
-    
-    <category term="Pseudo-tech" scheme="https://muneakira6.github.io/tags/Pseudo-tech/"/>
     
   </entry>
   
