@@ -6,7 +6,7 @@
   <link href="https://muneakira6.github.io/atom.xml" rel="self"/>
   
   <link href="https://muneakira6.github.io/"/>
-  <updated>2026-12-25T12:18:10.115Z</updated>
+  <updated>2026-12-28T11:33:18.595Z</updated>
   <id>https://muneakira6.github.io/</id>
   
   <author>
@@ -15,6 +15,25 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>大洗・ひたちなか 1泊2日 —— 2026-12-29（火）〜12-30（水）</title>
+    <link href="https://muneakira6.github.io/%E5%A4%A7%E6%B4%97_2026-12-29.html"/>
+    <id>https://muneakira6.github.io/%E5%A4%A7%E6%B4%97_2026-12-29.html</id>
+    <published>2026-12-28T11:33:00.000Z</published>
+    <updated>2026-12-28T11:33:18.595Z</updated>
+    
+    
+    <summary type="html">大洗・ひたちなか 1泊2日 —— 2026-12-29（火）〜12-30（水）：神磯の鳥居的傍晚和日出、ガルパン的商店街、平磯的白亜紀層、酒列磯前神社</summary>
+    
+    
+    
+    <category term="Others" scheme="https://muneakira6.github.io/categories/Others/"/>
+    
+    
+    <category term="外人" scheme="https://muneakira6.github.io/tags/%E5%A4%96%E4%BA%BA/"/>
+    
+  </entry>
   
   <entry>
     <title>伊豆 1泊2日 —— 2026-12-26（土）〜12-27（日）</title>
@@ -400,31 +419,6 @@
     
     
     <category term="外人" scheme="https://muneakira6.github.io/tags/%E5%A4%96%E4%BA%BA/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>学マスをMacで遊ぶ方法</title>
-    <link href="https://muneakira6.github.io/gkmas_mac.html"/>
-    <id>https://muneakira6.github.io/gkmas_mac.html</id>
-    <published>2025-05-11T16:23:56.000Z</published>
-    <updated>2026-02-05T14:59:32.000Z</updated>
-    
-    
-    <summary type="html">学園アイドルマスター（学マス）をMacで遊ぶための完全ガイド。Sideloadyを使ってIPAファイルをインストールし、横画面問題を解決する方法を解説します。</summary>
-    
-    
-    
-    <category term="Tech" scheme="https://muneakira6.github.io/categories/Tech/"/>
-    
-    
-    <category term="学マス" scheme="https://muneakira6.github.io/tags/%E5%AD%A6%E3%83%9E%E3%82%B9/"/>
-    
-    <category term="Mac" scheme="https://muneakira6.github.io/tags/Mac/"/>
-    
-    <category term="Sideloady" scheme="https://muneakira6.github.io/tags/Sideloady/"/>
-    
-    <category term="ゲーム" scheme="https://muneakira6.github.io/tags/%E3%82%B2%E3%83%BC%E3%83%A0/"/>
     
   </entry>
   
