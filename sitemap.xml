@@ -36,13 +36,13 @@
     <loc>https://muneakira6.github.io/about/</loc>  <lastmod>2026-09-23</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
+    <loc>https://muneakira6.github.io/search/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>  <url>
     <loc>https://muneakira6.github.io/categories/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/tags/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>  <url>
-    <loc>https://muneakira6.github.io/search/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/japan_credit_card.html</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
@@ -51,10 +51,10 @@
     <loc>https://muneakira6.github.io/korea_travel.html</loc>  <lastmod>2026-09-06</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/mocho_junrei_nagasaki.html</loc>  <lastmod>2026-09-06</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/mocho_junrei.html</loc>  <lastmod>2026-09-06</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/mocho_junrei.html</loc>  <lastmod>2026-09-06</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/mocho_junrei_nagasaki.html</loc>  <lastmod>2026-09-06</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/reddit.html</loc>  <lastmod>2026-06-09</lastmod>  <changefreq>monthly</changefreq>
@@ -114,10 +114,10 @@
     <loc>https://muneakira6.github.io/%E5%A4%96%E4%BA%BA%E3%81%8C%E5%AE%97%E6%95%99%E3%81%AB%E5%8B%A7%E8%AA%98%E3%81%95%E3%82%8C%E3%82%8B%E3%81%BE%E3%81%A7%E3%81%AE%E8%A9%B1.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/MyGO!!!!!_Junrei.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/MyGO!!!!!.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/MyGO!!!!!.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/MyGO!!!!!_Junrei.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/MyGO!!!!!_Junrei_note.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
@@ -126,10 +126,10 @@
     <loc>https://muneakira6.github.io/mocho.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/run.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/music_2023.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/music_2023.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/run.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/%E6%9D%82%E8%AE%B0.html</loc>  <lastmod>2025-08-26</lastmod>  <changefreq>monthly</changefreq>
@@ -370,6 +370,11 @@
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>  <url>
+    <loc>https://muneakira6.github.io/tags/RUN/</loc>
+    <lastmod>2025-08-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>  <url>
     <loc>https://muneakira6.github.io/tags/%E8%B5%B4%E6%97%A5%E7%BB%8F%E9%AA%8C/</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -377,11 +382,6 @@
   </url>  <url>
     <loc>https://muneakira6.github.io/tags/%E6%97%A5%E6%9C%AC%E7%94%9F%E6%B4%BB/</loc>
     <lastmod>2026-06-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>  <url>
-    <loc>https://muneakira6.github.io/tags/RUN/</loc>
-    <lastmod>2025-08-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>  <url>
