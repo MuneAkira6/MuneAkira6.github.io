@@ -1,4 +1,5 @@
 https://muneakira6.github.io/enban.html
+https://muneakira6.github.io/enban_en.html
 https://muneakira6.github.io/%E5%A4%A7%E6%B4%97_2026-12-29.html
 https://muneakira6.github.io/%E4%BC%8A%E8%B1%86_2026-12-26.html
 https://muneakira6.github.io/%E5%B2%A9%E6%B7%B5%E6%B0%B4%E9%96%80_2026-12-19.html
@@ -11,8 +12,8 @@ https://muneakira6.github.io/%E8%BB%BD%E4%BA%95%E6%B2%A2_2026-10-26.html
 https://muneakira6.github.io/%E7%A5%9E%E6%88%B8_2026-10-17.html
 https://muneakira6.github.io/about/
 https://muneakira6.github.io/search/
-https://muneakira6.github.io/categories/
 https://muneakira6.github.io/tags/
+https://muneakira6.github.io/categories/
 https://muneakira6.github.io/japan_credit_card.html
 https://muneakira6.github.io/korea_travel.html
 https://muneakira6.github.io/mocho_junrei.html
@@ -61,8 +62,8 @@ https://muneakira6.github.io/CD%20Database.html
 https://muneakira6.github.io/Japanese_Grammer.html
 https://muneakira6.github.io/Javascript_Grammer.html
 https://muneakira6.github.io/august_travel.html
-https://muneakira6.github.io/environment.html
 https://muneakira6.github.io/haitao.html
+https://muneakira6.github.io/environment.html
 https://muneakira6.github.io/hasunosura.html
 https://muneakira6.github.io/japan_ticket.html
 https://muneakira6.github.io/september_travel_2.html
@@ -112,10 +113,10 @@ https://muneakira6.github.io/categories/2025/
 https://muneakira6.github.io/categories/Others/
 https://muneakira6.github.io/categories/Music/
 https://muneakira6.github.io/categories/Japanese/
-https://muneakira6.github.io/categories/JavaScript/
 https://muneakira6.github.io/categories/%E3%82%A2%E3%83%8B%E3%83%A1/
-https://muneakira6.github.io/categories/Other/
+https://muneakira6.github.io/categories/JavaScript/
 https://muneakira6.github.io/categories/%E6%97%A5%E6%9C%AC%E7%94%9F%E6%B4%BB/
+https://muneakira6.github.io/categories/Other/
 https://muneakira6.github.io/categories/%E6%97%A5%E6%9C%AC%E7%94%9F%E6%B4%BB/%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97/
 https://muneakira6.github.io/categories/2023-Best/
 https://muneakira6.github.io/categories/%E6%97%A5%E6%9C%AC%E7%94%9F%E6%B4%BB/%E8%81%8C%E5%9C%BA/

@@ -3,6 +3,9 @@
     <loc>https://muneakira6.github.io/enban.html</loc>  <lastmod>2026-12-28</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
+    <loc>https://muneakira6.github.io/enban_en.html</loc>  <lastmod>2026-12-28</lastmod>  <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>  <url>
     <loc>https://muneakira6.github.io/%E5%A4%A7%E6%B4%97_2026-12-29.html</loc>  <lastmod>2026-12-28</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
@@ -39,10 +42,10 @@
     <loc>https://muneakira6.github.io/search/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/categories/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/tags/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/tags/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/categories/</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/japan_credit_card.html</loc>  <lastmod>2026-09-10</lastmod>  <changefreq>monthly</changefreq>
@@ -189,10 +192,10 @@
     <loc>https://muneakira6.github.io/august_travel.html</loc>  <lastmod>2024-12-03</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/environment.html</loc>  <lastmod>2024-12-03</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/haitao.html</loc>  <lastmod>2024-12-03</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/haitao.html</loc>  <lastmod>2024-12-03</lastmod>  <changefreq>monthly</changefreq>
+    <loc>https://muneakira6.github.io/environment.html</loc>  <lastmod>2024-12-03</lastmod>  <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/hasunosura.html</loc>  <lastmod>2024-12-03</lastmod>  <changefreq>monthly</changefreq>
@@ -435,23 +438,23 @@
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/categories/JavaScript/</loc>
-    <lastmod>2024-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>  <url>
     <loc>https://muneakira6.github.io/categories/%E3%82%A2%E3%83%8B%E3%83%A1/</loc>
     <lastmod>2026-09-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>  <url>
-    <loc>https://muneakira6.github.io/categories/Other/</loc>
-    <lastmod>2025-12-29</lastmod>
+    <loc>https://muneakira6.github.io/categories/JavaScript/</loc>
+    <lastmod>2024-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>  <url>
     <loc>https://muneakira6.github.io/categories/%E6%97%A5%E6%9C%AC%E7%94%9F%E6%B4%BB/</loc>
     <lastmod>2026-09-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>  <url>
+    <loc>https://muneakira6.github.io/categories/Other/</loc>
+    <lastmod>2025-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>  <url>
