@@ -4,6 +4,35 @@
   
     
     <entry>
+      <title>MacでBlu-rayをメニューごと再生する無料アプリ「Enban」：Blu-ray Player Proの代わりに作りました</title>
+      <link href="/enban.html"/>
+      <url>/enban.html</url>
+      
+        <content type="html"><![CDATA[<p><strong>Enban</strong> は、ディスクのメニューがそのまま使える Mac 用の Blu-ray プレーヤーです。無料のオープンソース（GPL）で、Apple シリコンの Mac でネイティブに動きます。名前は「円盤」から。</p><p>これまで Macgo の Blu-ray Player Pro を使っていましたが、もうメンテナンスされていません。なので、オープンソースの代替を作りました。</p><ul><li>ダウンロード: <a href="https://github.com/MuneAkira6/enban/releases/latest">https://github.com/MuneAkira6/enban/releases/latest</a></li><li>ソースコードと説明: <a href="https://github.com/MuneAkira6/enban/blob/main/README.ja.md">https://github.com/MuneAkira6/enban/blob/main/README.ja.md</a></li></ul><p><img src="/images/enban/player.webp" alt="Enbanで映像を再生している画面。下に再生バーと操作ボタンが並んでいる"></p><p>（画面は <em>Big Buck Bunny</em> で作ったテスト用ディスク。© 2008 Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>）</p><h2 id="Blu-ray-Player-Pro-はもう使えないのか"><a href="#Blu-ray-Player-Pro-はもう使えないのか" class="headerlink" title="Blu-ray Player Pro はもう使えないのか"></a>Blu-ray Player Pro はもう使えないのか</h2><p>今ある Mac でならまだ動きますが、先は長くありません。2026年12月に確認した時点で公式サイトは消えていました。アプリは Intel 版だけで、Intel アプリ全般を動かす Rosetta は <a href="https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment">macOS 27 まで</a>と Apple が書いています。</p><p>Enban は画面の配置もショートカットも Blu-ray Player Pro に合わせてあります。コードや画像は使っていません。</p><h2 id="できること"><a href="#できること" class="headerlink" title="できること"></a>できること</h2><ul><li>ディスクを入れるか、BDMV フォルダを開くと、家のプレーヤーと同じ順番で始まる。注意書き、オープニング、メニュー、本編。</li><li>メニューはマウスでも矢印キーでも選べる。再生中のポップアップメニューも出る。</li><li>途中で閉じても、次に開いたときに続きから見られる。</li><li>色は QuickTime Player とほぼ同じ。テスト用の色で比べて、差は255段階のうち1まで。</li><li>表示は日本語・英語・簡体字中国語。</li></ul><p>洋画に多い BD-J（Java）のメニューには対応していません。その場合はメニューなしで、いちばん長いタイトルが始まります。4K Ultra HD も対象外です。</p><h2 id="インストール"><a href="#インストール" class="headerlink" title="インストール"></a>インストール</h2><p>Apple シリコンの Mac と macOS 14 以降が必要です。動作を確認したのは macOS 27 だけです。</p><ol><li><a href="https://github.com/MuneAkira6/enban/releases/latest">Releases</a> から dmg をダウンロードして、「アプリケーション」に入れる。</li><li>一度開く。Apple の公証を受けていないので、macOS に止められます。</li><li>「システム設定」→「プライバシーとセキュリティ」で「このまま開く」を押す（<a href="https://support.apple.com/ja-jp/guide/mac-help/mh40616/mac">Apple の説明</a>）。</li></ol><h2 id="暗号化された-Blu-ray-を-Mac-で再生するには"><a href="#暗号化された-Blu-ray-を-Mac-で再生するには" class="headerlink" title="暗号化された Blu-ray を Mac で再生するには"></a>暗号化された Blu-ray を Mac で再生するには</h2><p>市販の BD はほとんど暗号化されています。Enban には復号の機能も鍵も入っていないので、<a href="https://www.makemkv.com/">MakeMKV</a> に付属しているライブラリに任せます。</p><ol><li>MakeMKV を「アプリケーション」フォルダに入れる。ほかの場所だと見つけられません。</li><li>MakeMKV を一度開いて、30日間の試用を始めるか、登録キーを入力する。</li><li>Enban を開いて、ディスクを入れる。設定なしで、10秒ほどで始まります。</li></ol><p>「保護バックエンドがこのディスクを開けませんでした。」と出たら、たいていは試用期間か登録キーの期限切れです。</p><p>この方法で確認したのは、2枚のディスクで再生が始まるところまで。メニューやチャプター移動はまだ一通り試せていません。この使い方が認められるかどうかは、住んでいる国や地域の法律によります。</p><h2 id="VLC-と何が違うのか"><a href="#VLC-と何が違うのか" class="headerlink" title="VLC と何が違うのか"></a>VLC と何が違うのか</h2><p>再生の中身は VLC のライブラリ（libVLC）です。VLC 本体でも BD のメニューは出せます。違うのは次の3つで、どれも作っていて引っかかったところです。</p><p><strong>色。</strong> VLC でそのまま再生すると、QuickTime より赤や緑がかなり派手になります。映像を描いているレイヤーに BT.709 の原色とガンマ 1.961 を指定して、あとは macOS に変換させたら揃いました。</p><p><strong>シーク直後の乱れ。</strong> 飛んだ先で画面が一瞬グレーになったり、ブロックノイズが出たりする問題です。VLC は飛ぶたびに TS の解析をやり直していて、PAT と PMT（どのパケットが映像かを書いた表）が来るまでのデータを捨てます。捨てた中に最初のキーフレームが入っていました。この2つの表を先頭に回すプラグインを書いて、19枚のディスクで7回ずつ飛ばして壊れたフレームは0。飛んだ後に1秒止まる癖も一緒に直りました。</p><p><strong>インターレース解除。</strong> 手元の BD は50枚中37枚がインターレース（1080i）ですが、調べると本編の映像は実際にはプログレッシブでした。全部にインターレース解除をかけていた最初の版では、再生にかかる電力の86%がそこに消えていました。櫛状の縞が見えたときだけ解除するようにして、6.4W が 0.65W に。VLC 本体は同じ映像で 1.8W でした（M6 の Mac mini、アイドル分を引いた値）。</p><p>細かい測定結果は<a href="https://github.com/MuneAkira6/enban/blob/main/docs/%E4%BA%8B%E5%AE%9E.md">リポジトリのメモ</a>にあります（中国語）。</p><h2 id="不具合を見つけたら"><a href="#不具合を見つけたら" class="headerlink" title="不具合を見つけたら"></a>不具合を見つけたら</h2><p>テストに使ったのは、ほぼ日本のライブと舞台の BD 50枚です。それ以外のディスクは何が起きるかわかりません。うまく動かないものがあれば <a href="https://github.com/MuneAkira6/enban/issues">GitHub の Issues</a> に書いてください。日本語で大丈夫です。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> Tech </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Mac </tag>
+            
+            <tag> Blu-ray </tag>
+            
+            <tag> Swift </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>大洗・ひたちなか 1泊2日 —— 2026-12-29（火）〜12-30（水）</title>
       <link href="/%E5%A4%A7%E6%B4%97_2026-12-29.html"/>
       <url>/%E5%A4%A7%E6%B4%97_2026-12-29.html</url>
@@ -548,9 +577,9 @@
       
         <tags>
             
-            <tag> 学マス </tag>
-            
             <tag> Mac </tag>
+            
+            <tag> 学マス </tag>
             
             <tag> Sideloady </tag>
             
