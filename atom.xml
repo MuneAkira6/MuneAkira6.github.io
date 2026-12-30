@@ -6,7 +6,7 @@
   <link href="https://muneakira6.github.io/atom.xml" rel="self"/>
   
   <link href="https://muneakira6.github.io/"/>
-  <updated>2026-12-28T16:02:22.860Z</updated>
+  <updated>2026-12-30T07:57:13.642Z</updated>
   <id>https://muneakira6.github.io/</id>
   
   <author>
@@ -21,10 +21,10 @@
     <link href="https://muneakira6.github.io/enban_en.html"/>
     <id>https://muneakira6.github.io/enban_en.html</id>
     <published>2026-12-28T16:10:00.000Z</published>
-    <updated>2026-12-28T16:02:22.860Z</updated>
+    <updated>2026-12-30T07:57:13.642Z</updated>
     
     
-    <summary type="html">Macgo&#39;s Blu-ray Player Pro is no longer maintained and only runs on Intel or through Rosetta. Enban is a free, open-source replacement that runs natively on Apple silicon and keeps the disc menus. How to install it, how to play encrypted Blu-rays with MakeMKV, and what it cannot do.</summary>
+    <summary type="html">Macgo Blu-ray Player Pro is no longer available. Enban is a free, open-source replacement for Apple silicon Macs that keeps the disc menus.</summary>
     
     
     
@@ -40,14 +40,14 @@
   </entry>
   
   <entry>
-    <title>MacでBlu-rayをメニューごと再生する無料アプリ「Enban」：Blu-ray Player Proの代わりに作りました</title>
+    <title>Macでブルーレイをメニューごと再生する無料アプリ「Enban」：Blu-ray Player Proの代わりに作りました</title>
     <link href="https://muneakira6.github.io/enban.html"/>
     <id>https://muneakira6.github.io/enban.html</id>
     <published>2026-12-28T14:55:00.000Z</published>
-    <updated>2026-12-28T16:02:22.873Z</updated>
+    <updated>2026-12-30T07:57:13.641Z</updated>
     
     
-    <summary type="html">Enbanは、ディスクのメニューがそのまま使えるMac用の無料・オープンソースのBlu-rayプレーヤー。メンテナンスが終わったMacgo Blu-ray Player Proの代わりに作りました。インストール方法、MakeMKVを使った暗号化Blu-rayの再生手順、VLCとの違いをまとめます。</summary>
+    <summary type="html">Enbanは、ディスクのメニューがそのまま使えるMac用の無料ブルーレイ再生アプリ。メンテナンスが終わったMacgo Blu-ray Player Proの代わりに作ったオープンソースです。MakeMKVで暗号化ディスクを再生する手順と、VLCとの違いも書きました。</summary>
     
     
     
@@ -336,11 +336,11 @@
     
     <category term="Mac" scheme="https://muneakira6.github.io/tags/Mac/"/>
     
-    <category term="Sideloady" scheme="https://muneakira6.github.io/tags/Sideloady/"/>
-    
     <category term="Gakumas" scheme="https://muneakira6.github.io/tags/Gakumas/"/>
     
     <category term="Gakuen Idol Master" scheme="https://muneakira6.github.io/tags/Gakuen-Idol-Master/"/>
+    
+    <category term="Sideloady" scheme="https://muneakira6.github.io/tags/Sideloady/"/>
     
     <category term="Gaming" scheme="https://muneakira6.github.io/tags/Gaming/"/>
     
